@@ -1,0 +1,131 @@
+body {
+  font-family: 'Outfit', sans-serif;
+  background: linear-gradient(135deg, #fdfbfb, #ebedee);
+  color: #333;
+  margin: 0;
+  padding: 0;
+  text-align: center;
+}
+
+/* Header */
+.banner {
+  background: #fff;
+  padding: 50px 20px;
+  box-shadow: 0 3px 12px rgba(0,0,0,0.1);
+}
+.banner h1 {
+  margin: 0;
+  font-size: 2.5em;
+  color: #ff6b81;
+}
+.subtitle {
+  color: #555;
+  font-size: 1.1em;
+  margin-bottom: 15px;
+}
+.top-btn {
+  margin-top: 10px;
+}
+
+/* Journey Cards */
+.journey-list {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 30px;
+  margin: 50px auto;
+  max-width: 1200px;
+}
+
+.journey-card {
+  background: white;
+  width: 320px;
+  border-radius: 15px;
+  padding: 25px;
+  box-shadow: 0 6px 15px rgba(0,0,0,0.1);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+.journey-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+}
+
+.profile-image {
+  width: 100px;
+  height: 100px;
+  border-radius: 50%;
+  object-fit: cover;
+  margin-bottom: 15px;
+  border: 3px solid #ff6b81;
+}
+
+.journey-card h2 {
+  color: #ff6b81;
+  font-weight: 600;
+  margin-bottom: 5px;
+}
+.journey-card h3 {
+  color: #333;
+  font-size: 1.1em;
+  margin-bottom: 10px;
+}
+.journey-card blockquote {
+  font-style: italic;
+  color: #777;
+  margin: 10px 0;
+  border-left: 3px solid #ff6b81;
+  padding-left: 10px;
+}
+.milestone {
+  margin-top: 15px;
+  background: #f9f9f9;
+  border-radius: 10px;
+  padding: 10px;
+}
+
+/* About Page */
+.profile-card {
+  background: white;
+  margin: 100px auto;
+  padding: 40px;
+  width: 350px;
+  border-radius: 20px;
+  box-shadow: 0 6px 25px rgba(0,0,0,0.15);
+}
+.profile-pic {
+  width: 120px;
+  height: 120px;
+  border-radius: 50%;
+  object-fit: cover;
+  margin-bottom: 15px;
+  box-shadow: 0 0 20px rgba(255, 107, 129, 0.4);
+}
+
+/* Buttons */
+.btn {
+  display: inline-block;
+  margin-top: 20px;
+  text-decoration: none;
+  background: #ff6b81;
+  color: white;
+  padding: 10px 25px;
+  border-radius: 30px;
+  transition: all 0.3s ease;
+}
+.btn:hover {
+  background: #ff4757;
+  transform: scale(1.05);
+}
+
+/* Footer */
+footer {
+  text-align: center;
+  padding: 20px;
+  background: #fff;
+  margin-top: 50px;
+  box-shadow: 0 -2px 8px rgba(0,0,0,0.1);
+}
+
+
+
+

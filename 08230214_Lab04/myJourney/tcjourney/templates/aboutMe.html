@@ -1,0 +1,35 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <title>About {{ info.name }}</title>
+  <link rel="stylesheet" href="{% static 'styles/styles.css' %}">
+  <!-- For quick debug you can add a temporary inline style to verify CSS loads:
+  <style> .css-loaded-check { display:none; } </style>
+  -->
+</head>
+
+<body class="about-page">
+
+  {% for info in infos %}
+  <div class="profile-card">
+
+    <h1>{{ info.name }}</h1>
+    <h3>{{ info.short_intro }}</h3>
+    <p class="bio">{{ info.bio }}</p>
+    <p><strong>Skills:</strong> {{ info.skills }}</p>
+
+    <a href="{% url 'home' %}" class="btn">← Back to Journeys</a>
+  </div>
+  {% empty %}
+  <div class="profile-card">
+    <p>No about information has been added yet.</p>
+    <a href="{% url 'home' %}" class="btn">← Back to Journeys</a>
+  </div>
+  {% endfor %}
+
+</body>
+
+</html>

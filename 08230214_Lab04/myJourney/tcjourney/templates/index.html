@@ -1,0 +1,38 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>My Learning Journeys</title>
+  <link rel="stylesheet" href="{% static 'styles/styles.css' %}">
+</head>
+<body class="journey-page">
+
+  <header class="banner">
+    <h1>🌍 My Learning Journeys</h1>
+    <p class="subtitle">Explore the inspiring journeys of learners</p>
+    <a href="{% url 'aboutMe' %}" class="btn top-btn">About Me</a>
+  </header>
+
+  <main>
+    <section class="journey-list">
+      {% for journey in journeys %}
+      <div class="journey-card">
+        <h2>{{ journey.student_name }}</h2>
+        <h3>{{ journey.title }}</h3>
+        <blockquote>“{{ journey.quote }}”</blockquote>
+        <p>{{ journey.description }}</p>
+        
+      </div>
+      {% empty %}
+      <p>No learning journeys added yet.</p>
+      {% endfor %}
+    </section>
+  </main>
+
+  <footer>
+    <p>© 2025 My Learning Journey Portal | Designed by You ✨</p>
+  </footer>
+
+</body>
+</html>
